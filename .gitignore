@@ -1,0 +1,11 @@
+# Fichiers de configuration sensibles
+config.data
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnement virtuel
+venv/
+.venv/
